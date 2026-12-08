@@ -1,6 +1,7 @@
 {
   "MSME-001": "jobwork-itc04-reconciler",
   "MSME-002": "machining-quote-calculator",
+  "MSME-003": "qr-job-traveler-live-wip-board",
   "MSME-006": "fabric-saree-costing",
   "MSME-007": "yarn-inventory-count-lot",
   "MSME-008": "fssai-license-navigator",
@@ -38,6 +39,10 @@
   "MSME-057": "digital-consignment-note-bilty-lr",
   "MSME-060": "commission-free-direct-booking-page",
   "MSME-063": "tap-log-downtime-oee-tracker",
+  "MSME-064": "shop-machine-preventive-maintenance",
+  "MSME-066": "gauge-calibration-due-date-register",
+  "MSME-067": "first-article-inspection-fai-report",
+  "MSME-069": "udyam-benefit-tender-eligibility-checker",
   "MSME-076": "gi-textile-authenticity-qr-passport",
   "MSME-601": "factory-electricity-bill-decoder-max",
   "MSME-602": "sheet-metal-bend-deduction-flat",

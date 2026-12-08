@@ -11,7 +11,9 @@
   "MSME-013": "whatsapp-catalog-order-book",
   "MSME-015": "bolikhata-voice-ledger",
   "MSME-016": "marginmate-landed-cost",
+  "MSME-017": "fpo-pooling-split-payment-ledger",
   "MSME-018": "fleet-doc-expiry-vault",
+  "MSME-019": "rider-cod-remittance-reconciler-gcash",
   "MSME-022": "export-price-builder",
   "MSME-023": "lc-discrepancy-pre-checker-ucp",
   "MSME-024": "one-entry-export-document-set",
@@ -26,6 +28,7 @@
   "MSME-039": "schedule-h1-sale-register",
   "MSME-040": "batch-near-expiry-guardian",
   "MSME-042": "verifiable-cert-issuer",
+  "MSME-043": "offline-phone-camera-omr-scanner-grader",
   "MSME-044": "rabill-running-account-bill-generator",
   "MSME-047": "senior-pwd-discount-compliance-till",
   "MSME-048": "ota-calendar-sync-guard",
@@ -35,6 +38,7 @@
   "MSME-076": "gi-textile-authenticity-qr-passport",
   "MSME-601": "factory-electricity-bill-decoder-max",
   "MSME-602": "sheet-metal-bend-deduction-flat",
+  "MSME-603": "machine-hour-rate-shop-overhead-costing",
   "MSME-607": "aql-finished-garment-inspection-logger",
   "MSME-608": "apparel-export-time-action-t",
   "MSME-642": "axle-load-overload-penalty-calculator",
@@ -44,5 +48,6 @@
   "MSME-675": "udin-register-attestation-guard",
   "MSME-676": "sec-reportorial-autopilot-gis-afs",
   "MSME-692": "pcpndt-form-f-register-monthly",
-  "MSME-734": "boat-passenger-manifest-coast-guard"
+  "MSME-734": "boat-passenger-manifest-coast-guard",
+  "MSME-740": "gadget-repair-job-ticket-device-intake"
 }

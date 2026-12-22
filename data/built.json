@@ -234,6 +234,7 @@
   "MSME-376": "india-artisan-formalization-navigator",
   "MSME-379": "first-export-documentation-kit",
   "MSME-395": "spc-control-chart-cp-cpk-calculator",
+  "MSME-407": "speeds-feeds-tap-drill-calculator",
   "MSME-497": "form-16-24q-26q-tds-return",
   "MSME-601": "factory-electricity-bill-decoder-max",
   "MSME-602": "sheet-metal-bend-deduction-flat",
@@ -275,7 +276,10 @@
   "MSME-676": "sec-reportorial-autopilot-gis-afs",
   "MSME-677": "ngo-trust-80g-12a-fcra-compliance",
   "MSME-692": "pcpndt-form-f-register-monthly",
+  "MSME-714": "exam-seating-plan-invigilation-roster",
+  "MSME-715": "clash-free-batch-timetable-faculty-load",
   "MSME-734": "boat-passenger-manifest-coast-guard",
   "MSME-735": "hotel-room-gst-rate-tax-invoice",
-  "MSME-740": "gadget-repair-job-ticket-device-intake"
+  "MSME-740": "gadget-repair-job-ticket-device-intake",
+  "MSME-756": "foundry-charge-mix-ladle-addition"
 }

@@ -488,6 +488,8 @@
   "MSME-750": "solar-o-m-generation-shortfall-tracker",
   "MSME-751": "garage-job-card-emission-test-reminder",
   "MSME-752": "ph-electrical-permit-pec-load-pack",
+  "MSME-753": "refrigerant-charge-recovery-log",
+  "MSME-754": "aerb-elora-x-ray-service-qa",
   "MSME-755": "gst-tcs-sec-52-gstr-8",
   "MSME-756": "foundry-charge-mix-ladle-addition"
 }
